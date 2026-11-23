@@ -10,7 +10,7 @@ layout: default
       <ul class="notes-index">
         {% for n in page.pdfs %}
           <li>
-            <a href="{{ site.github.url }}/{{ n.file }}" class="fw-bold">{{ n.title }}</a> <span class="text-muted">(PDF)</span>
+            <a href="{{ site.github.url }}/{{ n.file }}" class="fw-bold">{{ n.title }}</a>{% if n.status %} <span class="text-muted">({{ n.status }})</span>{% endif %} <span class="text-muted">(PDF)</span>
             {% if n.description %}<br>{{ n.description }}{% endif %}
           </li>
         {% endfor %}

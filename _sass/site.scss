@@ -145,3 +145,10 @@ body {
   font-size: 0.75em;
   color: #9b3d2f; // brick red, matching the notes links
 }
+
+// Video links stand out in the same brick red as the play symbol
+body a[href*="youtu.be"],
+body a[href*="youtube.com"] {
+  color: #9b3d2f;
+  font-weight: 500;
+}

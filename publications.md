@@ -5,6 +5,10 @@ title: "Publications"
 
 My papers/preprints are listed below in reverse chronological order.
 
+- **Inverse design of optical neural networks with gate-based quantum computers**<br>
+with N. Azevedo, M. Koni, E. Azubuike, J. Snyman, P. Ornelas, I. Sinayskiy, and I. Nape.<br>
+Preprint available at [arXiv:2612.31518](https://arxiv.org/abs/2612.31518).
+
 - **Exact lattice bosonization of double scaled c=1 matrix model**<br>
 with G. Mandal and A. Mohan.<br>
 Preprint available at [arXiv:2610.34376](https://arxiv.org/abs/2610.34376).

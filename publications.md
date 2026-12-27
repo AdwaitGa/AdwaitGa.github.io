@@ -3,19 +3,19 @@ layout: default
 title: "Publications"
 ---
 
-<div class="publications-list" markdown="1">
+<h1 class="h3 fw-bold border-bottom pb-3 mb-4">Publications</h1>
 
 My papers/preprints are listed below in reverse chronological order.
 
-- **Inverse design of optical neural networks with gate-based quantum computers**<br>
+- **Inverse Design of Optical Neural Networks with Gate-Based Quantum Computers**<br>
 with N. Azevedo, M. Koni, E. Azubuike, J. Snyman, P. Ornelas, I. Sinayskiy, and I. Nape.<br>
 Preprint available at [arXiv:2612.31518](https://arxiv.org/abs/2612.31518).
 
-- **Exact lattice bosonization of double scaled c=1 matrix model**<br>
+- **Exact Lattice Bosonization of Double Scaled c=1 Matrix Model**<br>
 with G. Mandal and A. Mohan.<br>
 Preprint available at [arXiv:2610.34376](https://arxiv.org/abs/2610.34376).
 
-- **To gauge or to double gauge? Matrix models, global symmetry, and black hole cohomologies**<br>
+- **To Gauge or to Double Gauge? Matrix Models, Global Symmetry, and Black Hole Cohomologies**<br>
 with T. Kibe, S. van Leuven, and K. Mathieson.<br>
 Preprint available at [arXiv:2512.02103](https://arxiv.org/abs/2512.02103).<br>
 Published in [J. High Energ. Phys. 2026, 133 (2026)](https://link.springer.com/article/10.1007/JHEP05(2026)133).
@@ -54,5 +54,3 @@ Published in [J. High Energ. Phys. 2019, 67 (2019)](https://doi.org/10.1007/JHEP
 with R. Sinha.<br>
 Preprint available at [arXiv:1706.07439](https://arxiv.org/abs/1706.07439).<br>
 Published in [Phys. Rev. D 100, 026017 (2019)](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.100.026017).
-
-</div>

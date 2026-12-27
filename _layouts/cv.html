@@ -6,52 +6,52 @@ layout: default
 
 <div class="row g-5 mb-5">
   <div>
-    <h3 class="fw-bold border-bottom pb-3 mb-5">CV</h3>
+    <h1 class="h3 fw-bold border-bottom pb-3 mb-5">CV</h1>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Education</h4>
+        <h2 class="h4">Education</h2>
       </div>
       <div class="col-md-10">
         {% for section in site.data.cv.education %}
-          <p class="fw-bold">{{ section.title }}</p>
+          <p class="fw-bold mb-1">{{ section.title }}</p>
           <p>{{ section.description }}</p>
         {% endfor %}
       </div>
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Academic Experience</h4>
+        <h2 class="h4">Academic Experience</h2>
       </div>
       <div class="col-md-10">
         {% for section in site.data.cv.academic-experience %}
-          <p class="fw-bold">{{ section.title }}</p>
+          <p class="fw-bold mb-1">{{ section.title }}</p>
           <p>{{ section.description }}</p>
         {% endfor %}
       </div>
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Talks</h4>
+        <h2 class="h4">Talks</h2>
       </div>
       <div class="col-md-10">
         {% for section in site.data.cv.talks %}
-          <p class="fw-bold">{{ section.title }}</p>
+          <p class="fw-bold mb-1">{{ section.title }}</p>
           <p>{{ section.description }}</p>
         {% endfor %}
       </div>
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Poster Presentation</h4>
+        <h2 class="h4">Poster Presentation</h2>
       </div>
       <div class="col-md-10">
-        <p class="fw-bold">{{ site.data.cv.other.poster.title }}</p>
+        <p class="fw-bold mb-1">{{ site.data.cv.other.poster.title }}</p>
         <p>{{ site.data.cv.other.poster.description }}</p>
       </div>
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Teaching Experience</h4>
+        <h2 class="h4">Teaching Experience</h2>
       </div>
       <div class="col-md-10">
         {% for item in site.data.cv.other.teaching %}
@@ -61,7 +61,7 @@ layout: default
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Languages</h4>
+        <h2 class="h4">Languages</h2>
       </div>
       <div class="col-md-10">
         <p>{{ site.data.cv.other.languages }}</p>
@@ -69,7 +69,7 @@ layout: default
     </div>
     <div class="row g-5 mb-5">
       <div class="col-md-2">
-        <h4>Other Skills</h4>
+        <h2 class="h4">Other Skills</h2>
       </div>
       <div class="col-md-10">
         <p>{{ site.data.cv.other.skills }}</p>

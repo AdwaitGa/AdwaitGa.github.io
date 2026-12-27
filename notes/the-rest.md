@@ -6,12 +6,12 @@ permalink: /notes/the-rest/
 
 <div class="row g-5 mb-5">
   <div class="col-md-12">
-    <h3 class="fw-bold border-bottom pb-3 mb-4">Collections</h3>
+    <h1 class="h3 fw-bold border-bottom pb-3 mb-4">Collections</h1>
     {% for c in site.data.collections %}
-      <h4 class="mt-4"><a href="{{ site.github.url }}/notes/{{ c.slug }}/">{{ c.title }}</a></h4>
+      <h2 class="h4 mt-4"><a href="{{ site.github.url }}/notes/{{ c.slug }}/">{{ c.title }}</a></h2>
     {% endfor %}
 
-    <h3 class="fw-bold border-bottom pb-3 mb-4 mt-5">All Notes</h3>
+    <h2 class="h3 fw-bold border-bottom pb-3 mb-4 mt-5">All Notes</h2>
     {% if site.posts.size == 0 %}
       <p>No notes yet.</p>
     {% endif %}

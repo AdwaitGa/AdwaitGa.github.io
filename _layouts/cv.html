@@ -55,7 +55,7 @@ layout: default
       </div>
       <div class="col-md-10">
         {% for item in site.data.cv.other.teaching %}
-          <p>{{ item }}</p>
+          <p{% unless forloop.last %} class="mb-1"{% endunless %}>{{ item }}</p>
         {% endfor %}
       </div>
     </div>

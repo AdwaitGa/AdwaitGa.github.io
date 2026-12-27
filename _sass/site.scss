@@ -52,7 +52,7 @@ body a {
   }
 }
 
-// Phones: smaller menu and gutters so everything fits on the screen
+// Phones: smaller menu so every item fits on the screen
 @media (max-width: 767.98px) {
   .site-nav {
     column-gap: 1rem;
@@ -62,8 +62,10 @@ body a {
       font-size: 0.9rem;
     }
   }
+}
 
-  // Match the column gutters to the page padding to avoid sideways scrolling
+// Phones and tablets: match the column gutters to the page padding to avoid sideways scrolling
+@media (max-width: 991.98px) {
   .site-main .row {
     --bs-gutter-x: 2rem;
   }

@@ -3,6 +3,8 @@ layout: default
 title: "Publications"
 ---
 
+<div class="publications-list" markdown="1">
+
 My papers/preprints are listed below in reverse chronological order.
 
 - **Inverse design of optical neural networks with gate-based quantum computers**<br>
@@ -53,3 +55,4 @@ with R. Sinha.<br>
 Preprint available at [arXiv:1706.07439](https://arxiv.org/abs/1706.07439).<br>
 Published in [Phys. Rev. D 100, 026017 (2019)](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.100.026017).
 
+</div>

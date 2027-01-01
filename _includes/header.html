@@ -10,7 +10,7 @@
   <nav class="site-nav mt-2 mt-md-0 ms-md-auto">
     {% for item in site.data.settings.menu %}
       {% assign target = item.url | remove_first: '/' %}
-      <a href="{{ site.github.url }}{{ item.url }}"{% if target == current %} aria-current="page"{% endif %}{% if item.url == '/notes' %} onclick="try{sessionStorage.removeItem('notesUnlocked')}catch(e){}"{% endif %}>{{ item.name }}</a>
+      <a href="{{ site.github.url }}{{ item.url }}"{% if target == current %} aria-current="page"{% endif %}>{{ item.name }}</a>
     {% endfor %}
   </nav>
 </header>
